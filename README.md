@@ -1,54 +1,73 @@
-![No data. No ads. Çocuklar oyun oynasın, verisi ve dikkati satılmasın.](gorseller/kapak.png)
+**English** · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Português](README.pt.md) · [Tiếng Việt](README.vi.md) · [日本語](README.ja.md)
 
-# #NoDataNoAds: Çocuklarımız için yazılımcılara bir çağrı
+![No data. No ads. Games, apps and services should not sell our data or our attention.](images/cover-en.jpg)
 
-**[Manifestoyu PDF olarak indir](NoDataNoAds-Manifesto.pdf)**
+# #NoDataNoAds: A call for games, apps and services
 
-Bir ebeveyn olarak ne çocuklarımın ne de evimizdeki cihazların verilerini kimseye vermek istiyorum. Küçük çocuklarımıza kimsenin reklam izletmesini de istemiyorum.
+**[Download the manifesto as a PDF](manifesto/NoDataNoAds-Manifesto-en.pdf)**
 
-Ücretsiz bir oyunun bedeli, çocuğun dikkati ya da verisi olmamalı. Gelişen teknoloji bu sorunu çözmek için de kullanılabilir. Ben de öyle yaptım: Claude ile Huppio’yu tasarladım ve yayınladım.
+As a parent, I do not want to hand over my children’s data, or the data of the devices in our home, to anyone. And I do not want anyone to make small children watch ads.
 
-## #NoDataNoAds ne demek?
+A free game should not be paid for with a child’s attention or data. The same is true for every app and every service, for children and for adults.
 
-Kısaca veri yok, reklam yok demek. Bu akım için beş kural öneriyorum:
+Technology can also be used to solve this problem. So that is what I did: I designed and published Huppio with Claude.
 
-1. Çocuğun kim olduğunu öğrenmeye çalışma.
-2. Kullanıcının verisini satma, reklam için kullanma.
-3. Çocuğun önüne reklam koyma.
-4. Cihazda yapılabilen işi cihazda yap, sunucuya gönderme.
-5. Yine de tuttuğun bir şey varsa açıkça yaz.
+## What does #NoDataNoAds mean?
 
-## İlk örnek: Huppio
+In short: no data, no ads. The call started with children’s games, but it is for all apps, websites and services. I suggest five rules:
 
-[Huppio](https://huppio.com/tr/), tarayıcıda açılan ücretsiz çocuk oyunları sitesidir. 190’dan fazla oyun var. Çocuklar kameranın karşısında elleriyle ve vücutlarıyla oynuyor, isteyen kamerasız da oynuyor. İndirme ve üyelik gerekmiyor.
+1. Do not ask for personal information the service does not need.
+2. Do not sell user data or use it for advertising.
+3. Do not show ads.
+4. If the device can do the work, do it on the device, not on a server.
+5. If you still store something, say so clearly.
 
-Evde, kreşte ve okulda şu kurallar geçerli:
+## A first example: Huppio
 
-- Kamera görüntüsü cihazda işlenir, bize gelmez.
-- Oynamak için ad, e-posta ya da yaş sormayız.
-- Oyunların içinde reklam ve satın alma yoktur. Reklam ağı kullanmayız.
-- Sohbet yoktur. Site çocuğu kendiliğinden başka bir siteye götürmez.
-- Çocukların verisini satmayız.
+[Huppio](https://huppio.com/en/) is a website with free children’s games that run in the browser. It has more than 190 games. Children play in front of the camera with their hands and bodies, or without a camera. There is nothing to download and no account to create.
 
-### Neyi tuttuğumuzu da açıkça yazıyorum
+At home, in nurseries and at school, these rules apply:
 
-“No data” demek kolay, bunu dürüstçe söylemek zor. 31 Aralık 2026’da durum şöyle:
+- Camera images are processed on the device and never reach us.
+- We do not ask for a name, an email address or an age to play.
+- There are no ads and no purchases inside the games. We use no ad network.
+- There is no chat. The site never sends a child to another website on its own.
+- We do not sell children’s data.
 
-- Hangi oyunun kaç kez oynandığını kimlik tutmadan sayıyoruz. Sayfa açılışlarını Cloudflare ölçüyor.
-- Rekor tablosuna yalnızca isteyen katılır. Hazır bir takma ad, puan, tahmini ülke ve şehir saklanır, istenince silinir.
-- Online oyunlarda oyun bilgisi sunucumuzdan geçer. Çocuğun takma adı ancak bir yetişkin izin verirse görünür.
-- İki sponsorumuz var. Logoları oyunların dışında, ayrı bir sayfada duruyor.
+### What we do store
 
-Ayrıntılar [gizlilik sayfamızda](https://huppio.com/tr/gizlilik/) ve [yayın ilkelerimizde](https://huppio.com/tr/ilkeler/) yazıyor.
+Saying “no data” is easy. Saying it honestly is hard. This is where we stand on 31 December 2026:
 
-## Yazılımcılara çağrım
+- We count how often each game is played, without identifying anyone. Cloudflare measures page views.
+- Only those who want to join the leaderboard. It stores a ready-made nickname, the score and an estimated country and city, and deletes them on request.
+- In online games, game data passes through our server. A child’s nickname is shown only if an adult allows it.
+- We have two sponsors. Their logos are on a separate page, outside the games.
 
-Açık kaynak, kod paylaşmayı dünya çapında bir harekete dönüştürdü. Ben de #NoDataNoAds adıyla benzer bir akım başlatmak istiyorum. Kullanıcı verisini satmayan ve reklam göstermeyen oyunlar, uygulamalar ve web siteleri yapmaya bütün yazılımcıları davet ediyorum.
+Details are in our [privacy policy](https://huppio.com/en/gizlilik/) and our [publishing principles](https://huppio.com/en/ilkeler/).
 
-Zor bir proje olduğunu biliyorum. En zor soru, gelirin nereden geleceği. Ben gönüllü ödemeleri ve açıkça yazılan sponsorluğu deneyeceğim. Daha iyi bir yol bilen varsa öğrenmek isterim.
+## My call to developers
 
-Ebeveynlerden ve öğretmenlerden isteğim, çocukların kullandığı uygulamalara şu iki soruyu sormaları: Hangi veriyi alıyor? Kimin reklamını gösteriyor?
+Open source turned sharing code into a worldwide movement. I want to start a similar one called #NoDataNoAds. I invite all developers, and everyone who offers a service, to build games, apps, websites and services that do not sell user data and do not show ads.
 
-## Katıl
+I know this is hard. The hardest question is where the income will come from. I will try voluntary payments and clearly labelled sponsorship. If you know a better way, I would like to learn it.
 
-Bu kurallara uyan bir projen varsa #NoDataNoAds etiketiyle paylaş. Birbirimizi bulalım.
+## To parents, teachers and all users
+
+Ask two questions about every app you use:
+
+- What data does it take?
+- Whose ads does it show?
+
+## Join in
+
+If you have a project that follows these rules, share it with the hashtag #NoDataNoAds. Let’s find each other.
+
+## Thank you
+
+This project was built with the help of artificial intelligence. Thank you to each of them:
+
+- **Claude** (Anthropic), first of all: it wrote the software with me and helped with the texts.
+- **ChatGPT** (OpenAI): it drew game covers and artwork, including our robot mascot.
+- **MediaPipe** (Google): it recognises hand and body movements on the device.
+
+And thank you to every other AI tool that helped along the way. This is my personal thanks. It does not mean that these companies support this call.
