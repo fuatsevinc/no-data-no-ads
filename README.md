@@ -39,7 +39,7 @@ At home, in nurseries and at school, these rules apply:
 Saying “no data” is easy. Saying it honestly is hard. This is where we stand on 31 December 2026:
 
 - We count how often each game is played, without identifying anyone. Cloudflare measures page views.
-- Only those who want to join the leaderboard. It stores a ready-made nickname, the score and an estimated country and city, and deletes them on request.
+- Joining the leaderboard is optional. It stores a ready-made nickname, the score and an estimated country and city, and deletes them on request.
 - In online games, game data passes through our server. A child’s nickname is shown only if an adult allows it.
 - We have two sponsors. Their logos are on a separate page, outside the games.
 
