@@ -36,11 +36,12 @@ A casa, al nido e a scuola valgono queste regole:
 
 ### Che cosa conserviamo comunque
 
-Dire “no data” è facile. Dirlo con onestà è difficile. Questa è la situazione al 31 dicembre 2026:
+Dire “no data” è facile. Dirlo con onestà è difficile. Questa è la situazione al 1º gennaio 2027:
 
 - Contiamo quante volte si gioca a ogni gioco, senza identificare nessuno. Cloudflare misura le visualizzazioni delle pagine.
 - Alla classifica partecipa solo chi vuole. Vengono conservati un soprannome già pronto, il punteggio, il paese e la città stimati, e si cancellano su richiesta.
 - Nei giochi online i dati di gioco passano dal nostro server. Il soprannome di un bambino si vede solo se un adulto lo permette.
+- Un adulto può commentare i giochi e, se vuole, aggiungere un’immagine o un breve video senza audio scelto da lui. Non chiediamo il nome, controlliamo tutto prima di pubblicarlo e lo cancelliamo su richiesta.
 - Abbiamo due sponsor. I loro loghi si trovano in una pagina a parte, fuori dai giochi.
 
 I dettagli sono nella nostra [informativa sulla privacy](https://huppio.com/it/gizlilik/) e nei nostri [principi editoriali](https://huppio.com/it/ilkeler/).

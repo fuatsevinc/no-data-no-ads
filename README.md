@@ -36,11 +36,12 @@ At home, in nurseries and at school, these rules apply:
 
 ### What we do store
 
-Saying “no data” is easy. Saying it honestly is hard. This is where we stand on 31 December 2026:
+Saying “no data” is easy. Saying it honestly is hard. This is where we stand on 1 January 2027:
 
 - We count how often each game is played, without identifying anyone. Cloudflare measures page views.
 - Joining the leaderboard is optional. It stores a ready-made nickname, the score and an estimated country and city, and deletes them on request.
 - In online games, game data passes through our server. A child’s nickname is shown only if an adult allows it.
+- Adults can comment on games and, if they wish, add a picture or a short silent video they choose themselves. We don’t ask for a name, we review everything before publishing, and we delete it on request.
 - We have two sponsors. Their logos are on a separate page, outside the games.
 
 Details are in our [privacy policy](https://huppio.com/en/gizlilik/) and our [publishing principles](https://huppio.com/en/ilkeler/).

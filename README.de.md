@@ -36,11 +36,12 @@ Zu Hause, in der Kita und in der Schule gelten diese Regeln:
 
 ### Was wir trotzdem speichern
 
-„No data“ ist leicht gesagt. Es ehrlich zu sagen, ist schwer. Das ist der Stand am 31. Dezember 2026:
+„No data“ ist leicht gesagt. Es ehrlich zu sagen, ist schwer. Das ist der Stand am 1. Januar 2027:
 
 - Wir zählen, wie oft jedes Spiel gespielt wird, ohne jemanden zu identifizieren. Seitenaufrufe misst Cloudflare.
 - An der Bestenliste nimmt nur teil, wer möchte. Gespeichert werden ein vorgegebener Spitzname, die Punktzahl sowie geschätztes Land und geschätzte Stadt. Auf Wunsch wird alles gelöscht.
 - Bei Online-Spielen laufen die Spieldaten über unseren Server. Der Spitzname eines Kindes ist nur sichtbar, wenn ein Erwachsener es erlaubt.
+- Erwachsene können Spiele kommentieren und ein eigenes Bild oder ein kurzes Video ohne Ton hinzufügen. Wir fragen nicht nach dem Namen, prüfen vor der Veröffentlichung und löschen auf Wunsch.
 - Wir haben zwei Sponsoren. Ihre Logos stehen außerhalb der Spiele auf einer eigenen Seite.
 
 Einzelheiten stehen in unserer [Datenschutzerklärung](https://huppio.com/de/gizlilik/) und in unseren [Grundsätzen](https://huppio.com/de/ilkeler/).

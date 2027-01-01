@@ -36,11 +36,12 @@ Evde, kreşte ve okulda şu kurallar geçerli:
 
 ### Neyi tuttuğumuzu da açıkça yazıyorum
 
-“No data” demek kolay, bunu dürüstçe söylemek zor. 31 Aralık 2026’da durum şöyle:
+“No data” demek kolay, bunu dürüstçe söylemek zor. 1 Ocak 2027’de durum şöyle:
 
 - Hangi oyunun kaç kez oynandığını kimlik tutmadan sayıyoruz. Sayfa açılışlarını Cloudflare ölçüyor.
 - Rekor tablosuna yalnızca isteyen katılır. Hazır bir takma ad, puan, tahmini ülke ve şehir saklanır, istenince silinir.
 - Online oyunlarda oyun bilgisi sunucumuzdan geçer. Çocuğun takma adı ancak bir yetişkin izin verirse görünür.
+- Bir yetişkin oyunlara yorum yazabilir, isterse kendi seçtiği bir resmi ya da sessiz kısa videoyu ekler. Ad istemeyiz, yayınlamadan önce inceleriz, istenince sileriz.
 - İki sponsorumuz var. Logoları oyunların dışında, ayrı bir sayfada duruyor.
 
 Ayrıntılar [gizlilik sayfamızda](https://huppio.com/tr/gizlilik/) ve [yayın ilkelerimizde](https://huppio.com/tr/ilkeler/) yazıyor.

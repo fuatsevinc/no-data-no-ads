@@ -36,11 +36,12 @@ En casa, en la guardería y en la escuela se aplican estas reglas:
 
 ### Lo que sí guardamos
 
-Decir «no data» es fácil. Decirlo con honestidad es difícil. Esta es la situación a 31 de diciembre de 2026:
+Decir «no data» es fácil. Decirlo con honestidad es difícil. Esta es la situación a 1 de enero de 2027:
 
 - Contamos cuántas veces se juega a cada juego, sin identificar a nadie. Cloudflare mide las visitas a las páginas.
 - En la tabla de récords solo participa quien quiere. Se guardan un apodo ya preparado, la puntuación y el país y la ciudad estimados, y se borran si se pide.
 - En los juegos en línea, los datos de la partida pasan por nuestro servidor. El apodo de un niño solo se ve si una persona adulta lo permite.
+- Un adulto puede comentar los juegos y, si quiere, añadir una imagen o un vídeo corto sin sonido que haya elegido. No pedimos el nombre, lo revisamos todo antes de publicarlo y lo borramos si se nos pide.
 - Tenemos dos patrocinadores. Sus logotipos están en una página aparte, fuera de los juegos.
 
 Los detalles están en nuestra [política de privacidad](https://huppio.com/es/gizlilik/) y en nuestros [principios de publicación](https://huppio.com/es/ilkeler/).

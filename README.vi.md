@@ -36,11 +36,12 @@ Nói ngắn gọn: không dữ liệu, không quảng cáo. Lời kêu gọi nà
 
 ### Những gì chúng tôi vẫn lưu
 
-Nói “no data” thì dễ. Nói điều đó một cách trung thực mới khó. Tình hình vào ngày 31 tháng 12 năm 2026 như sau:
+Nói “no data” thì dễ. Nói điều đó một cách trung thực mới khó. Tình hình vào ngày 1 tháng 1 năm 2027 như sau:
 
 - Chúng tôi đếm số lần mỗi trò chơi được chơi mà không nhận diện ai. Cloudflare đo số lượt xem trang.
 - Chỉ ai muốn mới tham gia bảng kỷ lục. Hệ thống lưu một biệt danh có sẵn, điểm số, quốc gia và thành phố ước tính, và xóa khi được yêu cầu.
 - Trong trò chơi trực tuyến, dữ liệu ván chơi đi qua máy chủ của chúng tôi. Biệt danh của trẻ chỉ hiện khi người lớn cho phép.
+- Người lớn có thể bình luận về trò chơi và, nếu muốn, thêm một hình ảnh hoặc video ngắn không có tiếng do chính mình chọn. Chúng tôi không hỏi tên, xem xét mọi nội dung trước khi đăng và xóa khi được yêu cầu.
 - Chúng tôi có hai nhà tài trợ. Logo của họ nằm ở một trang riêng, bên ngoài các trò chơi.
 
 Chi tiết có trong [chính sách quyền riêng tư](https://huppio.com/vi/gizlilik/) và [nguyên tắc xuất bản](https://huppio.com/vi/ilkeler/) của chúng tôi.

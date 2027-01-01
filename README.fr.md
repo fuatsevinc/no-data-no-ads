@@ -36,11 +36,12 @@ En bref : pas de données, pas de publicité. Cet appel est né des jeux pour en
 
 ### Ce que nous conservons malgré tout
 
-Dire « no data » est facile. Le dire honnêtement est difficile. Voici la situation au 31 décembre 2026 :
+Dire « no data » est facile. Le dire honnêtement est difficile. Voici la situation au 1er janvier 2027 :
 
 - Nous comptons combien de fois chaque jeu est joué, sans identifier personne. Cloudflare mesure les pages vues.
 - Seuls ceux qui le souhaitent participent au classement. Un pseudonyme prêt à l’emploi, le score ainsi que le pays et la ville estimés sont conservés, puis supprimés sur demande.
 - Dans les jeux en ligne, les données de jeu passent par notre serveur. Le pseudonyme d’un enfant n’est visible que si un adulte l’autorise.
+- Un adulte peut commenter les jeux et, s’il le souhaite, ajouter une image ou une courte vidéo sans son qu’il a choisie. Nous ne demandons pas de nom, nous vérifions tout avant publication et nous supprimons sur demande.
 - Nous avons deux sponsors. Leurs logos se trouvent sur une page à part, en dehors des jeux.
 
 Tous les détails figurent dans notre [politique de confidentialité](https://huppio.com/fr/gizlilik/) et nos [principes de publication](https://huppio.com/fr/ilkeler/).

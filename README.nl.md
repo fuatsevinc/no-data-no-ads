@@ -36,11 +36,12 @@ Thuis, op de opvang en op school gelden deze regels:
 
 ### Wat we toch bewaren
 
-“No data” zeggen is makkelijk. Het eerlijk zeggen is moeilijk. Dit is de stand op 31 december 2026:
+“No data” zeggen is makkelijk. Het eerlijk zeggen is moeilijk. Dit is de stand op 1 januari 2027:
 
 - We tellen hoe vaak elk spel wordt gespeeld, zonder iemand te identificeren. Cloudflare meet de paginaweergaven.
 - Alleen wie dat wil, doet mee aan de ranglijst. We bewaren een kant-en-klare bijnaam, de score en het geschatte land en de geschatte stad, en verwijderen die op verzoek.
 - Bij online spellen gaan de spelgegevens via onze server. De bijnaam van een kind is alleen zichtbaar als een volwassene dat toestaat.
+- Volwassenen kunnen reageren op spellen en, als ze willen, een zelfgekozen afbeelding of korte video zonder geluid toevoegen. We vragen niet om een naam, bekijken alles vóór publicatie en verwijderen het op verzoek.
 - We hebben twee sponsors. Hun logo’s staan op een aparte pagina, buiten de spellen.
 
 De details staan in ons [privacybeleid](https://huppio.com/nl/gizlilik/) en in onze [uitgangspunten](https://huppio.com/nl/ilkeler/).
